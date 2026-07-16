@@ -33,3 +33,11 @@ The goal of this project is to build a professional portfolio website and apply
 basic web development concepts using HTML and CSS.
 </p>
 
+<h2>Live Demo</h2>
+
+<p>
+To visit my personal portfolio website, please
+<a href="https://milaf.free.je/" target="_blank">
+click here
+</a>.
+</p>
